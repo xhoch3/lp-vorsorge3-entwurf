@@ -1,2 +1,3 @@
-# lp-vorsorge3-entwurf
-Entwurf Landingpage, nur zur Ansicht, noindex
+# Entwurf Landingpage vorsorge3
+
+Nur zur Ansicht, nicht veröffentlicht, noindex. Formular sendet nichts.
